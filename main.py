@@ -64,7 +64,7 @@ RECHERCHES = [
     },
     {
         "query":    "nike tech fleece",
-        "prix_max": 50,
+        "prix_max": 20,
         "couleurs": None,
         "type":     "vetement",
     },
