@@ -32,7 +32,7 @@ DISCORD_WEBHOOK_URL = "https://discordapp.com/api/webhooks/1508211250604019792/u
 ETATS_ACCEPTES = [6, 1, 2]   # Neuf avec/sans étiquette + Très bon état
 
 # Tailles acceptées pour les chaussures (en string, comme retournées par Vinted)
-TAILLES_CHAUSSURES = ["43", "43.5", "43,5"]
+TAILLES_CHAUSSURES = ["40", "41", "42", "43", "43.5", "43,5"]
 
 # Tailles acceptées pour les vêtements (Nike Tech Fleece)
 TAILLES_VETEMENTS = ["M"]
@@ -57,7 +57,7 @@ RECHERCHES = [
         "type":     "chaussure",
     },
     {
-        "query":    "nike vomero",
+        "query":    "nike vomero 5",
         "prix_max": 50,
         "couleurs": ["gris", "grise", "grey", "noir", "black", "noire"],
         "type":     "chaussure",
@@ -67,6 +67,12 @@ RECHERCHES = [
         "prix_max": 20,
         "couleurs": None,
         "type":     "vetement",
+    },
+    {
+        "query":    "asics gel sekiran",
+        "prix_max": 50,
+        "couleurs": None,
+        "type":     "chaussure",
     },
 ]
 
